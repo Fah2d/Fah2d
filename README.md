@@ -61,6 +61,13 @@ fahad = {
 
 </div>
 
+## 🎬 Did you know I Make Tech Content?
+
+I break down AI & engineering concepts in short-form Arabic videos.
+
+https://github.com/user-attachments/assets/6c071afa-5968-4432-9eed-3339171f884a
+
+▶️ More on [TikTok] soon !
 ---
 
 <div align="center">
