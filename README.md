@@ -1,17 +1,17 @@
 <div align="center">
 
 # Hey, I'm Fahad 👋
-### Data & AI Engineer · Building cool stuff 🚀
+### Data & AI Engineer · Building cool stuff 
 
 </div>
 
-## 🎬 Did you know I make tech content?
+## Did you know I make tech content? 🎬
 
 I break down AI & engineering concepts in short-form Arabic videos.
 
 https://github.com/user-attachments/assets/6c071afa-5968-4432-9eed-3339171f884a
 
-▶️ More on TikTok soon!
+More on TikTok soon! ▶️ 
 
 <div align="center">
 
@@ -68,7 +68,6 @@ fahad = {
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahad-abdullah-043039346)
-[![Twitter/X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahad.dirby@gmail.com)
 
 </div>
