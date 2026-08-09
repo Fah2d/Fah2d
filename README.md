@@ -3,6 +3,18 @@
 # Hey, I'm Fahad 👋
 ### Data & AI Engineer · Building cool stuff 🚀
 
+</div>
+
+## 🎬 Did you know I make tech content?
+
+I break down AI & engineering concepts in short-form Arabic videos.
+
+https://github.com/user-attachments/assets/6c071afa-5968-4432-9eed-3339171f884a
+
+▶️ More on TikTok soon!
+
+<div align="center">
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=435&lines=Model+Trainer+by+day%2C+Model+Trainer+by+night;Turning+data+into+decisions+%F0%9F%93%8A;If+it+learns%2C+I+build+it+%F0%9F%9A%80;AI+enthusiast+%F0%9F%A4%96)](https://git.io/typing-svg)
 
 </div>
@@ -61,17 +73,8 @@ fahad = {
 
 </div>
 
-## 🎬 Did you know I Make Tech Content?
-
-I break down AI & engineering concepts in short-form Arabic videos.
-
-https://github.com/user-attachments/assets/6c071afa-5968-4432-9eed-3339171f884a
-
-▶️ More on [TikTok] soon !
 ---
 
 <div align="center">
-
-*"Data is the new oil — I'm just the refinery."* ⚗️
-
+<i>"Data is the new oil — I'm just the refinery."</i> ⚗️
 </div>
